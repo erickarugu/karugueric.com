@@ -31,6 +31,17 @@ export function About() {
                 {p}
               </motion.p>
             ))}
+
+            <motion.blockquote
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="mt-4 border-l-2 border-accent pl-5 text-lg italic text-foreground/90"
+            >
+              If you want the one-line version: I&apos;d rather ship
+              something small and correct than something big and fragile.
+            </motion.blockquote>
           </div>
 
           <motion.div

@@ -33,7 +33,8 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.05 }}
             className="text-balance text-4xl font-medium tracking-tight text-foreground sm:text-5xl lg:text-6xl"
           >
-            Hey, I&apos;m Eric. I build things that don&apos;t fall over.
+            Hey, I&apos;m Eric. I build software that doesn&apos;t crash when
+            it counts.
           </motion.h1>
 
           <motion.p

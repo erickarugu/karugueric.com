@@ -3,7 +3,7 @@
 import { motion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { featuredProjects, otherProjects } from "@/lib/data";
-import { ProjectVisual } from "./ProjectVisual";
+import { BrowserFrame } from "./BrowserFrame";
 
 export function Projects() {
   return (
@@ -14,31 +14,33 @@ export function Projects() {
           title="A few projects, and the story behind each"
         />
 
-        <div className="mt-16 flex flex-col gap-16">
+        <div className="mt-16 flex flex-col gap-24">
           {featuredProjects.map((project) => (
             <motion.div
               key={project.slug}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.5 }}
-              className="grid gap-6 sm:grid-cols-[200px_1fr] sm:gap-8"
             >
-              <div className="aspect-[4/3] w-full sm:aspect-square">
-                <ProjectVisual slug={project.slug} accent={project.accent} />
-              </div>
+              <a href={project.links[0].href} target="_blank" rel="noreferrer">
+                <BrowserFrame
+                  src={project.image}
+                  alt={`Screenshot of ${project.name}`}
+                  domain={project.domain}
+                  aspectRatio={project.imageAspect}
+                />
+              </a>
 
-              <div>
-                <div className="mb-2 flex items-center gap-2">
-                  <span
-                    className="font-mono text-xs"
-                    style={{ color: project.accent }}
-                  >
-                    {project.kicker}
-                  </span>
-                </div>
+              <div className="mt-6 max-w-3xl">
+                <span
+                  className="font-mono text-xs"
+                  style={{ color: project.accent }}
+                >
+                  {project.kicker}
+                </span>
 
-                <h3 className="text-xl font-medium text-foreground sm:text-2xl">
+                <h3 className="mt-2 text-xl font-medium text-foreground sm:text-2xl">
                   {project.name}
                 </h3>
                 <p className="mt-3 leading-relaxed text-muted">

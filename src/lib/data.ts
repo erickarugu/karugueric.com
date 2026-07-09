@@ -2,7 +2,8 @@ export const profile = {
   name: "Eric Karugu",
   role: "Fullstack Engineer & System Architect",
   location: "Nairobi, Kenya",
-  email: "erickaruguh@gmail.com",
+  // Char codes for the contact email, kept out of plain text so basic scrapers can't harvest it from the page source.
+  emailCodes: [101, 114, 105, 99, 107, 97, 114, 117, 103, 117, 104, 64, 103, 109, 97, 105, 108, 46, 99, 111, 109],
   github: "https://github.com/erickarugu",
   linkedin: "https://www.linkedin.com/in/eric-karugu",
   twitter: "https://x.com/karugu_eric",
@@ -12,15 +13,15 @@ export const profile = {
 export const about = {
   paragraphs: [
     "I studied Physics and Computer Science at Multimedia University of Kenya, which is really just a roundabout way of saying I've always liked figuring out how things work underneath. That curiosity turned into a career building software: 5+ years now, most of it spent on systems where getting it wrong costs someone real money.",
-    "For three years I was Co-Founder and CTO of Fleetsimplify, a mobility startup in Nairobi backed by Google for Startups, Toyota Tsusho's Mobility 54, and Alchemist Accelerator. I led a small engineering team, ran our infrastructure on GCP and Kubernetes, and once migrated 10,000+ user wallets to a new payment provider with zero downtime, live, while the company kept running on top of it. Along the way, the systems I built processed over $3M and served 12,000+ users at 99.9% uptime.",
-    "These days I train AI coding agents at Turing (top 1% of their global developer network) and build my own products on the side, the three below among them. Still the same habit: pull something apart until I understand it, then build it better.",
+    "For three years I was Co-Founder and CTO of Fleetsimplify, a mobility startup in Nairobi backed by Google for Startups, Toyota Tsusho's Mobility 54, and Alchemist Accelerator. I led a small engineering team and ran our infrastructure on GCP and Kubernetes. Along the way, the systems I built processed over $4M in payment volume and served 12,000+ users at 99.9% uptime.",
+    "These days I train AI coding agents at Turing (top 1% of their global developer network) and build my own products on the side, the ones below among them. Still the same habit: pull something apart until I understand it, then build it better.",
   ],
 };
 
 export const highlights = [
-  "$3M+ processed",
-  "10K+ wallets migrated, zero downtime",
-  "12K+ users served",
+  "$4M+ in payment volume processed",
+  "25K+ people using stuff I've built",
+  "99.9% uptime",
   "Top 1% globally at Turing",
 ];
 
@@ -32,6 +33,9 @@ export type Project = {
   stack: string[];
   links: { label: string; href: string }[];
   accent: string;
+  image: string;
+  imageAspect: string;
+  domain: string;
 };
 
 export const featuredProjects: Project[] = [
@@ -40,13 +44,16 @@ export const featuredProjects: Project[] = [
     name: "Instadriver",
     kicker: "Fleetsimplify",
     description:
-      "I spent three years as Co-Founder and CTO of Fleetsimplify (backed by Google for Startups, Toyota Tsusho's Mobility 54, and Alchemist Accelerator), and Instadriver is the product I'm proudest of. It's a marketplace connecting professional drivers with fleet and vehicle owners across Kenya's gig economy: drivers build a verified profile and get hired, owners get a partner app with real-time earnings, vehicle tracking, and maintenance visibility. I architected the whole thing, from the mobile apps down to the infrastructure underneath. It's live on iOS and Android today, still running.",
-    stack: ["React Native", "NestJS", "PostgreSQL", "GCP", "Kubernetes"],
+      "I spent three years as Co-Founder and CTO of Fleetsimplify (backed by Google for Startups, Toyota Tsusho's Mobility 54, and Alchemist Accelerator), and Instadriver is the product I'm proudest of. It's a marketplace connecting professional drivers with fleet and vehicle owners across Kenya's gig economy: drivers build a verified profile and get hired, owners get a partner app with real-time earnings, vehicle tracking, and maintenance visibility. I spearheaded the whole thing: architected the backend and infrastructure, built the web frontend on Next.js myself, and directed the team building the native iOS and Android apps. It's live today, still running.",
+    stack: ["Next.js", "NestJS", "PostgreSQL", "GCP", "Kubernetes"],
     links: [
       { label: "instadriver.co", href: "https://instadriver.co" },
       { label: "fleetsimplify.com", href: "https://fleetsimplify.com" },
     ],
     accent: "#ff8a3d",
+    image: "/projects/instadriver.webp",
+    imageAspect: "1440 / 640",
+    domain: "instadriver.co",
   },
   {
     slug: "wordweave",
@@ -57,6 +64,9 @@ export const featuredProjects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     links: [{ label: "wordweav.com", href: "https://wordweav.com" }],
     accent: "#baff3d",
+    image: "/projects/wordweave.webp",
+    imageAspect: "1440 / 470",
+    domain: "wordweav.com",
   },
   {
     slug: "fuelkenya",
@@ -64,12 +74,28 @@ export const featuredProjects: Project[] = [
     kicker: "Solo project",
     description:
       "Fuel prices in Kenya are set monthly by a regulator and published as a PDF nobody wants to read. FuelKenya turns that into something usable: live pump prices for petrol, diesel, and kerosene across 224 towns, price history, a countdown to the next pricing cycle, and a trip-cost calculator. I built the data pipeline, the public API, and the frontend, and I still maintain it.",
-    stack: ["Next.js", "TypeScript", "PostgreSQL", "Public API"],
+    stack: ["Next.js", "FastAPI", "PostgreSQL", "Public API"],
     links: [
       { label: "fuelkenya.com", href: "https://fuelkenya.com" },
       { label: "API docs", href: "https://docs.fuelkenya.com" },
     ],
     accent: "#3dd6ff",
+    image: "/projects/fuelkenya.webp",
+    imageAspect: "1440 / 750",
+    domain: "fuelkenya.com",
+  },
+  {
+    slug: "cvbuilder",
+    name: "CV Builder",
+    kicker: "WordWeave",
+    description:
+      "An offshoot of WordWeave: an ATS-friendly CV and cover letter builder with AI drafting and match scoring, plus a Kanban board that tracks every application so job hunters aren't juggling a CV in one app, a tracker in a spreadsheet, and a cover letter in a random doc. Paste a job link and it fills in the company and role, scores your CV against the actual description, and drafts a tailored cover letter in one click. Built on Next.js and MongoDB.",
+    stack: ["Next.js", "MongoDB", "AI"],
+    links: [{ label: "cv.wordweav.com", href: "https://cv.wordweav.com" }],
+    accent: "#6366f1",
+    image: "/projects/cvbuilder.webp",
+    imageAspect: "1440 / 800",
+    domain: "cv.wordweav.com",
   },
 ];
 
@@ -77,7 +103,7 @@ export const otherProjects = [
   {
     name: "AnchorPay",
     description:
-      "An open-source Wallet-as-a-Service backend, the kind of payment infrastructure behind the zero-downtime wallet migrations I've led in production.",
+      "An open-source Wallet-as-a-Service backend: clean, typed, and built the way I like payment infrastructure to be, boring in all the right ways.",
     stack: ["NestJS", "PostgreSQL", "Redis", "Docker"],
     href: "https://github.com/erickarugu/anchorpay-be",
   },
@@ -119,10 +145,10 @@ export const experience: ExperienceItem[] = [
     org: "Fleetsimplify",
     period: "Feb 2023 - Mar 2026",
     points: [
-      "Architected and executed a zero-downtime emergency migration of 10,000+ user financial wallets and payment infrastructure to a new provider, protecting the company's core revenue stream.",
       "Designed and ran a resilient GCP + Kubernetes infrastructure supporting 12,000+ users at 99.9% uptime.",
       "Directed the migration from React.js to Next.js (SSR), cutting page load times by 50% and improving retention.",
       "Led a team of 5 engineers: Git workflows, deployment standards, code review, and SOLID architecture.",
+      "Migrated payment infrastructure to a new provider with zero downtime.",
     ],
   },
   {
@@ -141,7 +167,7 @@ export const experience: ExperienceItem[] = [
     period: "Nov 2021 - Feb 2023",
     points: [
       "Digitized manual fleet management operations into automated workflows.",
-      "Built a digital payment system from scratch with OAuth 2.0 and OpenID Connect, processing over $3M in automated revenue collection.",
+      "Built a digital payment system from scratch with OAuth 2.0 and OpenID Connect, processing over $4M in automated revenue collection.",
     ],
   },
   {
@@ -159,7 +185,7 @@ export const skills: { category: string; items: string[] }[] = [
   { category: "Languages", items: ["TypeScript", "JavaScript (ES6+)", "Python", "SQL"] },
   {
     category: "Backend",
-    items: ["NestJS", "Node.js", "Express", "GraphQL", "REST APIs", "OAuth 2.0", "OpenID Connect"],
+    items: ["NestJS", "FastAPI", "Node.js", "Express", "GraphQL", "REST APIs", "OAuth 2.0", "OpenID Connect"],
   },
   {
     category: "Frontend",
