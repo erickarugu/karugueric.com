@@ -94,7 +94,7 @@ export const featuredProjects: Project[] = [
     links: [{ label: "cv.wordweav.com", href: "https://cv.wordweav.com" }],
     accent: "#6366f1",
     image: "/projects/cvbuilder.webp",
-    imageAspect: "1440 / 800",
+    imageAspect: "1440 / 1400",
     domain: "cv.wordweav.com",
   },
 ];
