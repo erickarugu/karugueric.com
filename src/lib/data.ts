@@ -97,6 +97,19 @@ export const featuredProjects: Project[] = [
     imageAspect: "1440 / 1400",
     domain: "cv.wordweav.com",
   },
+  {
+    slug: "silo",
+    name: "Data Silo",
+    kicker: "WordWeave",
+    description:
+      "Privacy-first web analytics with revenue attribution built in: one script tag, no cookie banner, no dashboard you need a manual for. Visitor identity rotates daily instead of being persisted to a device, and it connects to Stripe to show which channel actually drove the sale, down to the referrer. It also ships an MCP server so AI agents like Claude can query the analytics directly. Built solo, currently monitoring this portfolio.",
+    stack: ["Next.js", "TypeScript", "MCP", "Stripe"],
+    links: [{ label: "silo.wordweav.com", href: "https://silo.wordweav.com" }],
+    accent: "#3b82f6",
+    image: "/projects/silo.webp",
+    imageAspect: "1440 / 620",
+    domain: "silo.wordweav.com",
+  },
 ];
 
 export const otherProjects = [
