@@ -115,13 +115,6 @@ export const otherProjects = [
     href: "https://github.com/erickarugu/anchorpay-be",
   },
   {
-    name: "The Flex",
-    description:
-      "A property rental platform with a full admin dashboard, Hostaway API sync for guest reviews, and Google reviews integration.",
-    stack: ["Next.js 15", "React 19", "shadcn/ui", "Supabase"],
-    href: "https://the-flex-one.vercel.app",
-  },
-  {
     name: "FilesDrive",
     description:
       "A cheaper Google Drive alternative: simple, fast file storage without the enterprise price tag.",
