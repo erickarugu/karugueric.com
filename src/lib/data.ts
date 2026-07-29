@@ -56,19 +56,6 @@ export const featuredProjects: Project[] = [
     domain: "instadriver.co",
   },
   {
-    slug: "wordweave",
-    name: "WordWeave",
-    kicker: "Solo project",
-    description:
-      "WordWeave is mine end to end: product, design, and code. It rewrites AI-generated text so it reads like a person wrote it, which turned out to be a much harder problem than it sounds. I designed it, built it on Next.js, and shipped it solo.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    links: [{ label: "wordweav.com", href: "https://wordweav.com" }],
-    accent: "#baff3d",
-    image: "/projects/wordweave.webp",
-    imageAspect: "1440 / 470",
-    domain: "wordweav.com",
-  },
-  {
     slug: "fuelkenya",
     name: "FuelKenya",
     kicker: "Solo project",
@@ -113,6 +100,13 @@ export const featuredProjects: Project[] = [
 ];
 
 export const otherProjects = [
+  {
+    name: "WordWeave",
+    description:
+      "An AI text humanizer that rewrites AI-generated content so it reads like a person wrote it. Mine end to end: product, design, and code.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    href: "https://wordweav.com",
+  },
   {
     name: "AnchorPay",
     description:
