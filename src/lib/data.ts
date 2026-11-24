@@ -74,39 +74,32 @@ export const featuredProjects: Project[] = [
   {
     slug: "cvbuilder",
     name: "CV Builder",
-    kicker: "WordWeave",
+    kicker: "Hubpane",
     description:
-      "An offshoot of WordWeave: an ATS-friendly CV and cover letter builder with AI drafting and match scoring, plus a Kanban board that tracks every application so job hunters aren't juggling a CV in one app, a tracker in a spreadsheet, and a cover letter in a random doc. Paste a job link and it fills in the company and role, scores your CV against the actual description, and drafts a tailored cover letter in one click. Built on Next.js and MongoDB.",
+      "An ATS-friendly CV and cover letter builder with AI drafting and match scoring, plus a Kanban board that tracks every application so job hunters aren't juggling a CV in one app, a tracker in a spreadsheet, and a cover letter in a random doc. Paste a job link and it fills in the company and role, scores your CV against the actual description, and drafts a tailored cover letter in one click. Built on Next.js and MongoDB.",
     stack: ["Next.js", "MongoDB", "AI"],
-    links: [{ label: "cv.wordweav.com", href: "https://cv.wordweav.com" }],
+    links: [{ label: "cv.hubpane.com", href: "https://cv.hubpane.com" }],
     accent: "#6366f1",
     image: "/projects/cvbuilder.webp",
     imageAspect: "1440 / 1400",
-    domain: "cv.wordweav.com",
+    domain: "cv.hubpane.com",
   },
   {
     slug: "silo",
     name: "Data Silo",
-    kicker: "WordWeave",
+    kicker: "Hubpane",
     description:
       "Privacy-first web analytics with revenue attribution built in: one script tag, no cookie banner, no dashboard you need a manual for. Visitor identity rotates daily instead of being persisted to a device, and it connects to Stripe to show which channel actually drove the sale, down to the referrer. It also ships an MCP server so AI agents like Claude can query the analytics directly. Built solo, currently monitoring this portfolio.",
     stack: ["Next.js", "TypeScript", "MCP", "Stripe"],
-    links: [{ label: "silo.wordweav.com", href: "https://silo.wordweav.com" }],
+    links: [{ label: "silo.hubpane.com", href: "https://silo.hubpane.com" }],
     accent: "#3b82f6",
     image: "/projects/silo.webp",
     imageAspect: "1440 / 620",
-    domain: "silo.wordweav.com",
+    domain: "silo.hubpane.com",
   },
 ];
 
 export const otherProjects = [
-  {
-    name: "WordWeave",
-    description:
-      "An AI text humanizer that rewrites AI-generated content so it reads like a person wrote it. Mine end to end: product, design, and code.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    href: "https://wordweav.com",
-  },
   {
     name: "AnchorPay",
     description:

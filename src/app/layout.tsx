@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 const siteUrl = "https://karugueric.com";
 const title = "Eric Karugu, Fullstack Engineer & System Architect";
 const description =
-  "Nairobi-based fullstack engineer, ex Co-Founder & CTO of Fleetsimplify. Building financial infrastructure, mobility platforms, and AI-era products, from Instadriver to WordWeave and FuelKenya.";
+  "Nairobi-based fullstack engineer, ex Co-Founder & CTO of Fleetsimplify. Building financial infrastructure, mobility platforms, and AI-era products, from Instadriver to FuelKenya and Hubpane.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -64,7 +64,7 @@ export default function RootLayout({
         <Script
           defer
           data-site-id="5410fbdd2442"
-          src="https://silo.wordweav.com/monitor.js"
+          src="https://silo.hubpane.com/monitor.js"
         />
       </body>
     </html>
