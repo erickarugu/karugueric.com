@@ -91,11 +91,11 @@ export const featuredProjects: Project[] = [
     description:
       "Privacy-first web analytics with revenue attribution built in: one script tag, no cookie banner, no dashboard you need a manual for. Visitor identity rotates daily instead of being persisted to a device, and it connects to Stripe to show which channel actually drove the sale, down to the referrer. It also ships an MCP server so AI agents like Claude can query the analytics directly. Built solo, currently monitoring this portfolio.",
     stack: ["Next.js", "TypeScript", "MCP", "Stripe"],
-    links: [{ label: "silo.hubpane.com", href: "https://silo.hubpane.com" }],
+    links: [{ label: "datarevly.com", href: "https://datarevly.com" }],
     accent: "#3b82f6",
     image: "/projects/silo.webp",
     imageAspect: "1440 / 620",
-    domain: "silo.hubpane.com",
+    domain: "datarevly.com",
   },
 ];
 

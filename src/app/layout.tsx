@@ -64,7 +64,7 @@ export default function RootLayout({
         <Script
           defer
           data-site-id="5410fbdd2442"
-          src="https://silo.hubpane.com/monitor.js"
+          src="https://datarevly.com/monitor.js"
         />
       </body>
     </html>
